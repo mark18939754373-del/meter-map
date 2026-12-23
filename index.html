@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="電表地圖">
+<meta name="theme-color" content="#ffffff">
+<title>電表地圖</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="routeBtn"><b id="routeName">選擇路線</b><span id="routeCount"></span></button>
+  <div id="chips"><span id="gps" class="chip">等待定位</span><span id="offline" class="chip">離線準備中</span></div>
+</header>
+<main>
+  <div id="map"></div>
+  <div id="cross" hidden></div>
+  <div id="side"><button id="locate" aria-label="回到我的位置">我的<br>位置</button><button id="track" aria-pressed="false">記錄<br>軌跡</button></div>
+  <div id="move" hidden><p>拖動地圖，把十字對準電表</p><button id="moveNo">取消</button><button id="moveOk" class="main">放在這裡</button></div>
+</main>
+<nav><button id="listBtn">清單</button><button id="shoot" class="main">拍電表</button><button id="backupBtn">備份</button></nav>
+<section id="sheet" hidden role="dialog" aria-modal="true"><div id="sheetIn"></div></section>
+<div id="toast" role="status" hidden></div>
+<input id="cam" type="file" accept="image/*" capture="environment" hidden>
+<input id="pick" type="file" accept="image/jpeg" multiple hidden>
+<input id="zip" type="file" accept=".zip,application/zip" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
