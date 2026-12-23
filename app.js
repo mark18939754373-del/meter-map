@@ -2,6 +2,7 @@ import * as maplibregl from './vendor/maplibre-gl.mjs';
 import * as DB from './db.js';
 import { dist, cluster, bestFix, readExif, ZipWriter, openZip } from './lib.js';
 
+if (navigator.standalone) document.documentElement.classList.add('ios-app');
 const $ = id => document.getElementById(id);
 const uid = () => Date.now().toString(36) + '-' + crypto.getRandomValues(new Uint32Array(1))[0].toString(36);
 const h = (tag, props = {}, ...kids) => {

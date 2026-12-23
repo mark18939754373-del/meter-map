@@ -7,6 +7,8 @@ button{min-height:48px;border:1px solid var(--line);border-radius:10px;backgroun
 button:active{background:var(--soft)}button.main{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}button.danger{color:var(--red)}
 button:focus-visible{outline:3px solid #2b7de9;outline-offset:2px}
 header{display:flex;gap:8px;align-items:center;padding:calc(6px + env(safe-area-inset-top)) 10px 6px;border-bottom:1px solid var(--line)}
+/* iOS 會把狀態列下方約 34px 淡化模糊，主畫面版把內容移到它下面 */
+.ios-app header{padding-top:calc(38px + env(safe-area-inset-top))}.ios-app #sheetIn{max-height:calc(100% - 44px - env(safe-area-inset-top))}
 #routeBtn{flex:1;min-width:0;text-align:left;display:flex;flex-direction:column;padding:5px 12px;line-height:1.3}
 #routeName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}#routeCount{font-size:14px;color:var(--mute)}
 #chips{display:flex;flex-direction:column;gap:4px}.chip{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);white-space:nowrap;text-align:center}

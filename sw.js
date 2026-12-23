@@ -1,5 +1,5 @@
 // 第一次開啟時把整個 APP 和地圖存進手機，之後不需要網路。改檔案時要把 VERSION 加一。
-const VERSION = 'meter-map-app-1';
+const VERSION = 'meter-map-app-2';
 const FILES = ['index.html', 'style.css', 'app.js', 'lib.js', 'db.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png', 'data/map.json',
   'vendor/maplibre-gl.css', 'vendor/maplibre-gl.mjs', 'vendor/maplibre-gl-worker.mjs', 'vendor/maplibre-gl-shared.mjs'];
 addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))));
